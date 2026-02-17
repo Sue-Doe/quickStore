@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login · QuickStore</title>
+  <link rel="stylesheet" href="/css/login.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">QuickStore</a>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h1 class="title" id = "loginTitle">Login</h1>
+
+      <form id="loginForm" class="form">
+        <label class="label">
+          Username
+          <input id="username" class="input" type="text" autocomplete="username" required />
+        </label>
+
+        <label class="label">
+          Password
+          <input id="password" class="input" type="password" autocomplete="current-password" required />
+        </label>
+        <button class="btn" type="button" id="sendLoginRequest">Login</button>
+
+        <p id="error" class="error" aria-live="polite"></p>
+        <p class="small">
+            Don’t have an account?
+            <button class="btn" type="button" id="accountbtn">Sign up</button>
+        </p>
+    </form>
+
+    </section>
+  </main>
+
+  <script src="/JS/login.js"></script>
+</body>
+</html>

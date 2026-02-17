@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{product_name}}</title>
+  <link rel="stylesheet" href="/css/product.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">QuickStore</a>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="imageBox">
+        <img class="productImg" src="{{product_path}}" alt="Product image" />
+      </div>
+
+      <div class="info">
+        <h1 class="name">{{product_name}}</h1>
+        <p class="price">$ {{product_price}}</p>
+
+        <p class="desc">
+          A short description goes here. Keep it simple and clear.
+        </p>
+
+        <div class="actions">
+          <button id="btn" class="btn" type="button">Add to cart</button>
+          <a class="link" href="/">Back</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+<script src="/JS/prodPage.js"></script> 
+
+</html>
+
